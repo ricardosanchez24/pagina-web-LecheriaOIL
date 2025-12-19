@@ -1,0 +1,430 @@
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+  scroll-padding-top: 0rem;
+}
+.body-contenido{
+  margin-left: 20rem;
+  margin-right: 20rem;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+/*esto se usa para quitar el margen por defecto*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contenedor {
+  width: 95%;
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  margin: 0 0 5rem 0;
+  font-weight: 900;
+}
+p{
+  font-size: 1.8rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 4.6rem;
+}
+
+h3 {
+  font-size: 6rem;
+  text-align: center;
+}
+a{
+    font-size: 1.8rem;
+    color: aliceblue;
+}
+img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+header{
+    background-color: #333;
+    width: 100%;
+    padding: 1rem 0;
+}
+.fuente {
+   font-family: 'Arial', sans-serif;
+}
+.color-titulo{
+    color: azure;
+}
+.contenido-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo en header */
+.logo-link{
+  display: inline-block;
+}
+.logo{
+  display: block;
+  width: 12rem;
+  max-width: 100%;
+  height: auto;
+}
+.btn-contacto{
+  background-color: #ff6b00;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.6rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+.btn-contacto:hover{
+  filter: brightness(0.95);
+}
+
+/* Estilos para la sección de contacto */
+.contacto{
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  padding: 4rem 0;
+}
+
+.contacto__map{
+  flex: 0 0 50%;
+}
+
+.contacto__map iframe{
+  width: 100%;
+  height: 28rem;
+  border: 0;
+  border-radius: 0.6rem;
+}
+
+.contacto__map-note{
+  font-size: 1.4rem;
+  color: #666;
+  margin-top: 0.8rem;
+}
+
+.contacto__info{
+  flex: 1 1 50%;
+}
+
+.contacto__info h2{
+  font-size: 3.2rem;
+  margin-bottom: 1rem;
+}
+
+.contacto__info p{
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1.6rem;
+}
+
+.contacto__cta{
+  display: flex;
+  justify-content: flex-start;
+}
+
+@media (max-width: 768px){
+  .contacto{
+    flex-direction: column;
+    text-align: center;
+  }
+  .contacto__cta{
+    justify-content: center;
+  }
+  .contacto__map iframe{
+    height: 20rem;
+  }
+  .btn-contacto{
+    padding: 0.6rem 1.2rem;
+    font-size: 1.4rem;
+  }
+}
+.navegacion-principal{
+    display: flex;
+    gap: 2rem;
+}
+.footer{
+    background-color: #333;
+    padding: 2rem 0;
+    margin-top: 5rem;
+}
+.contenido-footer{
+    text-align: center;
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.imagen-principal{
+    width: 30rem;
+    margin: 0 auto;
+    max-width: 100%;
+}
+.h2--bienvenido{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.entrada{
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+}
+
+.entrada__img{
+  flex: 0 0 40%;
+}
+
+.entrada__img img{
+  width: 100%;
+  max-width: 24rem;
+  height: auto;
+  margin: 0;
+  display: block;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+
+.entrada__texto{
+  flex: 1 1 60%;
+}
+
+@media (max-width: 768px){
+  .entrada{
+    flex-direction: column;
+    text-align: center;
+    gap: 1.6rem;
+  }
+
+  .entrada__img{
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .entrada__texto{
+    width: 100%;
+  }
+}
+
+/* Estilos para la sección de servicios */
+.servicios{
+  padding: 4rem 0;
+}
+
+.servicios h2{
+  text-align: center;
+  margin-bottom: 3.2rem;
+  font-size: 3.2rem;
+}
+
+.servicios__grid{
+  display: flex;
+  gap: 2.4rem;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.servicio{
+  background: #f7f7f7;
+  padding: 2rem;
+  border-radius: 0.8rem;
+  flex: 1 1 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.servicio__icon{
+  font-size: 4.8rem;
+  width: 6rem;
+  height: 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 0.8rem;
+  color: #ff6b00;
+  margin-bottom: 0.6rem;
+}
+
+.servicio h3{
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.servicio p{
+  margin: 0;
+  color: #333;
+  font-size: 1.6rem;
+}
+
+@media (max-width: 900px){
+  .servicios__grid{
+    flex-direction: column;
+    gap: 1.6rem;
+  }
+  .servicio{
+    text-align: center;
+    align-items: center;
+  }
+  .servicio__icon{
+    font-size: 6rem;
+  }
+}
+
+/* Sección: Por qué elegirnos */
+.porque{
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  padding: 4rem 0;
+}
+
+.porque__img{
+  flex: 0 0 40%;
+}
+
+.porque__img img{
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  border-radius: 0.6rem;
+  display: block;
+  object-fit: cover;
+}
+
+.porque__texto{
+  flex: 1 1 60%;
+}
+
+.porque__texto h2{
+  font-size: 3rem;
+  margin-bottom: 1.2rem;
+}
+
+.porque__texto p{
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px){
+  .porque{
+    flex-direction: column;
+    text-align: center;
+  }
+  .porque__img{
+    width: 100%;
+    flex: 0 0 auto;
+  }
+  .porque__texto{
+    width: 100%;
+  }
+}
+
+/* Sección: Clientes satisfechos */
+.clientes{
+  padding: 4rem 0;
+}
+.clientes h2{
+  text-align: center;
+  margin-bottom: 2.4rem;
+  font-size: 3.2rem;
+}
+.clientes__grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.cliente{
+  background: #fff;
+  border-radius: 0.8rem;
+  padding: 1.6rem;
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+}
+.cliente__avatar{
+  width: 5.2rem;
+  height: 5.2rem;
+  border-radius: 50%;
+  background: #ffefea;
+  color: #ff6b00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+.cliente__name{
+  font-size: 1.8rem;
+  margin: 0 0 0.4rem 0;
+}
+.cliente__text{
+  margin: 0 0 0.8rem 0;
+  color: #444;
+  font-size: 1.6rem;
+}
+.rating{
+  width: 10rem;
+  height: 1.6rem;
+  background: linear-gradient(90deg, #ffd700 0%, #ffd700 100%);
+  border-radius: 0.8rem;
+  overflow: hidden;
+  position: relative;
+  background-color: #e6e6e6;
+}
+.rating__fill{
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg,#ffd700,#ffc107);
+}
+.rating__num{
+  margin-left: 0.8rem;
+  font-weight: 700;
+  color: #333;
+}
+
+@media (max-width: 1024px){
+  .clientes__grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px){
+  .clientes__grid{
+    grid-template-columns: 1fr;
+  }
+  .cliente{
+    flex-direction: row;
+  }
+}
+.contacto__info{
+    margin-top: 0;
+    text-align: center;
+}
