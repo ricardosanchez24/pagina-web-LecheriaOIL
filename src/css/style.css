@@ -81,11 +81,55 @@ header{
 .logo-link{
   display: inline-block;
 }
-.logo{
+.logo-svg{
   display: block;
-  width: 12rem;
+  width: 28rem;
   max-width: 100%;
   height: auto;
+  transition: transform 200ms ease, filter 200ms ease;
+}
+.logo-link:hover .logo-svg{
+  transform: translateY(-4px) scale(1.03);
+  filter: drop-shadow(0 14px 26px rgba(0,0,0,0.18));
+}
+
+/* Texto del logo visible en pantallas pequeñas (oculto en desktop) */
+.logo-text{
+  display: none;
+  font-size: 2.6rem;
+  font-weight: 900;
+  margin-left: 0.8rem;
+}
+.logo-text-left{
+  color: #ffffff;
+}
+.logo-text-right{
+  color: #ff6b00;
+  margin-left: 0.4rem;
+}
+
+@media (max-width: 700px){
+  .logo-svg{
+    display: none;
+  }
+  .logo-text{
+    display: inline-block;
+  }
+  .logo-text{
+    font-size: 2.2rem;
+  }
+}
+
+/* Header fijo (sticky) */
+header{
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  backdrop-filter: blur(6px);
+}
+
+header .contenido-header{
+  padding: 0.6rem 0;
 }
 .btn-contacto{
   background-color: #ff6b00;

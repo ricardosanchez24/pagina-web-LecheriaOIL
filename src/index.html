@@ -9,9 +9,35 @@
 </head>
 <header>
     <div class="contenedor contenido-header">
-        <!-- Logo (reemplaza ./img/logo.png por tu logo) -->
+        <!-- Logo SVG inline (edítalo o reemplázalo por otro SVG) -->
         <a href="./index.html" class="logo-link" aria-label="Ir a inicio">
-            <img src="./img/lodo 1.0.jpg" alt="LecheriaOIL" class="logo">
+            <svg class="logo-svg" viewBox="0 0 560 140" role="img" aria-label="LecheriaOIL" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="g1" x1="0" x2="1">
+                        <stop offset="0%" stop-color="#ff8a2b"/>
+                        <stop offset="100%" stop-color="#ff5a00"/>
+                    </linearGradient>
+                    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.25" flood-color="#000"/>
+                    </filter>
+                </defs>
+
+                <!-- Emblema: círculo naranja con engranaje estilizado (más profesional) -->
+                <g transform="translate(16,12) scale(1.1)" filter="url(#shadow)">
+                    <circle cx="60" cy="60" r="48" fill="url(#g1)" />
+                    <g transform="translate(60,60) scale(0.6)">
+                        <path d="M0,-40 L8,-36 L12,-28 L20,-24 L20,-12 L12,-8 L8,0 L12,8 L20,12 L20,24 L12,28 L8,36 L0,40 L-8,36 L-12,28 L-20,24 L-20,12 L-12,8 L-8,0 L-12,-8 L-20,-12 L-20,-24 L-12,-28 L-8,-36 Z" fill="#fff" opacity="0.95"/>
+                    </g>
+                </g>
+
+                <!-- Texto principal: Lecheria (blanco) | OIL (degradado naranja) -->
+                <g transform="translate(150,92)">
+                    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#ffffff">Lecheria</text>
+                    <text x="260" y="0" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="900" fill="url(#g1)">OIL</text>
+                </g>
+            </svg>
+            <!-- Texto visible en pantallas pequeñas; puedes modificar el texto aquí -->
+            <span class="logo-text"><span class="logo-text-left">Lecheria</span><span class="logo-text-right">OIL</span></span>
         </a>
         <nav class="navegacion-principal">
             <div class="contacto__cta">
@@ -151,10 +177,11 @@ Ya sea un cambio de aceite preventivo o una reparación compleja de motor, nuest
 
                 <div class="contacto__info">
                     
-                    <p class="fuente">¿Listo para agendar una cita o recibir más información? Contáctanos ahora y obtén una evaluación gratuita. Respuesta rápida, presupuesto claro y garantía en los trabajos.</p>
+                    <p class="fuente"> Carrera 6, Lechería 6016, Anzoátegui</p>
+                    <p>Contactanos para obtener tu presupuesto</p>
                     <div class="contacto__cta">
                         <!-- Reemplaza XXXXXXX por el número con código de país sin + ni espacios. Ej: 5491234567890 -->
-                        <a class="btn-contacto" href="https://wa.me/584248586413" target="_blank" rel="noopener noreferrer">Contacto</a>
+                        <a class="btn-contacto" href="https://wa.me/584248646612" target="_blank" rel="noopener noreferrer">Obtener presupuesto</a>
                     </div>
                 </div>
             </section>
@@ -165,6 +192,7 @@ Ya sea un cambio de aceite preventivo o una reparación compleja de motor, nuest
     <div class="contenedor contenido-footer">
         <p class="fuente color-titulo">LecheriaOIL &copy; 2026</p>
         <p class="fuente color-titulo">Todos los derechos reservados</p>
+        <a class="fuente" href="https://wa.me/584248646612">Contactanos</a>
     </div>
 </footer>
 </html>
