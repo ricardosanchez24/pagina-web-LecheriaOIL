@@ -229,6 +229,7 @@ header .contenido-header{
 .h2--bienvenido{
     text-align: center;
     margin-bottom: 3rem;
+    padding: 1.5rem;
 }
 .entrada{
   display: flex;
@@ -252,6 +253,97 @@ header .contenido-header{
 
 .entrada__texto{
   flex: 1 1 60%;
+}
+
+/* Hero: full-width background with overlay */
+.hero{
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.hero__bg{
+  position: absolute;
+  inset: 0;
+  background-image: url('../img/imagen mecanico.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  transform: translateZ(0);
+}
+.hero::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.45));
+  z-index: 1;
+}
+.hero__content{
+  position: relative;
+  z-index: 2;
+  min-height: 48rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 0;
+  color: #fff;
+}
+.hero__title{
+  font-size: 4.8rem;
+  line-height: 1.02;
+  margin: 0 0 1.2rem 0;
+  font-weight: 900;
+  color: #ffffff;
+}
+.hero__lead{
+  font-size: 1.8rem;
+  color: rgba(255,255,255,0.95);
+  max-width: 70ch;
+  margin-bottom: 2.4rem;
+}
+.hero__ctas{
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+.btn{
+  display: inline-block;
+  padding: 1rem 1.8rem;
+  border-radius: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+  text-align: center;
+}
+.btn--primary{
+  background: linear-gradient(90deg,#ff8a2b,#ff5a00);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(255,107,0,0.18);
+}
+.btn--primary:hover{filter:brightness(0.98);}
+.btn--secondary{
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.9);
+}
+.btn--secondary:hover{background: rgba(255,255,255,0.05);}
+
+/* Ensure hero background keeps focus on smaller screens */
+@media (max-width: 1024px){
+  .hero__bg{background-position: center 35%;}
+  .hero__title{font-size:4.2rem}
+}
+
+@media (max-width: 768px){
+  .hero__content{min-height:40rem; padding:4rem 0}
+  .hero__title{font-size:2.6rem; text-align:center}
+  .hero__lead{font-size:1.6rem; text-align:center; max-width:46ch}
+  .hero__ctas{flex-direction:column; gap:0.8rem; align-items:center}
+  .btn{width:90%; max-width:320px}
+}
+
+@media (max-width:480px){
+  .hero__content{min-height:32rem; padding:3rem 0}
+  .hero__title{font-size:2.2rem}
+  .hero__lead{font-size:1.5rem}
 }
 
 @media (max-width: 768px){
@@ -471,4 +563,100 @@ header .contenido-header{
 .contacto__info{
     margin-top: 0;
     text-align: center;
+}
+
+/* Ajustes globales responsive adicionales */
+@media (max-width: 1024px){
+  .body-contenido{
+    margin-left: 4rem;
+    margin-right: 4rem;
+  }
+  .logo-svg{
+    width: 22rem;
+  }
+  .servicio__icon{
+    width: 5.2rem;
+    height: 5.2rem;
+    font-size: 5rem;
+  }
+}
+
+@media (max-width: 768px){
+  header{
+    padding: 0.3rem 0;
+    background-color: rgba(51,51,51,0.95);
+  }
+  .contenido-header{
+    padding: 0.4rem 0;
+  }
+  .logo-svg{
+    display: none;
+  }
+  .logo-text{
+    display: inline-block;
+    font-size: 1.9rem;
+  }
+  .logo-text-left{color:#ffffff}
+  .logo-text-right{color:#ff6b00}
+
+  .navegacion-principal{
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: center;
+  }
+  .navegacion-principal a{
+    font-size: 1.6rem;
+  }
+
+  .body-contenido{
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+
+  .h2--bienvenido{
+    font-size: 2.6rem;
+  }
+
+  .servicios__grid{
+    flex-direction: column;
+  }
+
+  .clientes__grid{
+    grid-template-columns: 1fr;
+  }
+
+  .cliente{
+    flex-direction: row;
+  }
+
+  .cliente__avatar{
+    width: 4.6rem;
+    height: 4.6rem;
+    font-size: 1.4rem;
+  }
+
+  .servicio__icon{
+    font-size: 5.2rem;
+  }
+
+  .contacto__map iframe{
+    height: 18rem;
+  }
+
+  .contacto__cta .btn-contacto{
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px){
+  html{font-size:56%;}
+  .logo-text{font-size:1.6rem}
+  .h2--bienvenido{font-size:2.2rem}
+  p{font-size:1.6rem}
+  .servicio__icon{font-size:4.6rem; width:4.6rem; height:4.6rem}
+  .cliente__avatar{width:4rem; height:4rem; font-size:1.2rem}
+  .rating{width:8rem; height:1.4rem}
+  .contacto__map iframe{height:14rem}
+  .btn-contacto{font-size:1.4rem; padding:0.6rem}
+  .body-contenido{margin-left:1rem; margin-right:1rem}
 }
